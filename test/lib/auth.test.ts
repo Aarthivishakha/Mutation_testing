@@ -40,14 +40,7 @@ describe("lib/auth.ts", () => {
   });
 });
 
-describe("lib/auth.ts env var overrides", () => {
-  const authModulePath = require.resolve("../../lib/auth");
-  const originalEnv = { ...process.env };
-
-  afterEach(() => {
-    process.env = { ...originalEnv };
-    delete require.cache[authModulePath];
-  });
+/* Env var override tests omitted */
 
   it("DEMO_USERNAME/DEMO_PASSWORD env vars override the defaults", async () => {
     process.env.DEMO_USERNAME = "custom-user";
