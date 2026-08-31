@@ -1,0 +1,15 @@
+{
+  "branch": "branch-10",
+  "omittedMetrics": [
+    "Mutation Kill Rate %",
+    "Semantic Integrity Check",
+    "Change Resilience Testing",
+    "Boundary Mutant Analysis"
+  ],
+  "metricsCovered": [
+    "Logic Error Sensitivity",
+    "Test Rigor Assessment",
+    "Weak Spot Localization"
+  ],
+  "createdAt": "2026-08-31T12:48:57.198Z"
+}
