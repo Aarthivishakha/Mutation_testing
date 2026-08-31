@@ -1,10 +1,14 @@
 {
   "$schema": "https://raw.githubusercontent.com/stryker-mutator/stryker-js/master/packages/api/schema/stryker-schema.json",
   "packageManager": "npm",
-  "plugins": ["@stryker-mutator/mocha-runner"],
+  "plugins": [
+    "@stryker-mutator/mocha-runner"
+  ],
   "testRunner": "mocha",
   "mochaOptions": {
-    "spec": ["test/**/*.test.ts"]
+    "spec": [
+      "test/**/*.test.ts"
+    ]
   },
   "mutate": [
     "lib/db.ts",
@@ -13,7 +17,11 @@
     "lib/require-session.ts",
     "pages/api/items.ts"
   ],
-  "reporters": ["clear-text", "json", "html"],
+  "reporters": [
+    "clear-text",
+    "json",
+    "html"
+  ],
   "jsonReporter": {
     "fileName": "mutation-report.json"
   },
@@ -22,10 +30,5 @@
   },
   "coverageAnalysis": "perTest",
   "concurrency": 2,
-  "tempDirName": ".stryker-tmp",
-  "thresholds": {
-    "high": 80,
-    "low": 60,
-    "break": null
-  }
+  "tempDirName": ".stryker-tmp"
 }
